@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mini Oyunlar - Eğlenceli Zeka Oyunları</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1><i class="fas fa-gamepad"></i> Mini Oyunlar</h1>
+            <p>Eğlenceli zeka oyunları koleksiyonu</p>
+        </header>
+
+        <div class="games-grid">
+            <!-- 1. Kör Sıralama -->
+            <div class="game-card" data-game="blind-sort">
+                <div class="game-icon">🔢</div>
+                <h3>Kör Sıralama</h3>
+                <p>1-50 arası sayıları küçükten büyüğe sırala</p>
+                <button class="play-btn">Oyna</button>
+            </div>
+
+            <!-- 2. Büyük mü, Küçük mü? -->
+            <div class="game-card" data-game="bigger-smaller">
+                <div class="game-icon">⚖️</div>
+                <h3>Büyük mü, Küçük mü?</h3>
+                <p>Sayının büyük mü küçük mü olduğunu tahmin et</p>
+                <button class="play-btn">Oyna</button>
+            </div>
+
+            <!-- 3. Renk Avı -->
+            <div class="game-card" data-game="color-hunt">
+                <div class="game-icon">🎨</div>
+                <h3>Renk Avı</h3>
+                <p>Hedef renkteki kutuya hızlıca tıkla</p>
+                <button class="play-btn">Oyna</button>
+            </div>
+
+            <!-- 4. Kelime Tahmini -->
+            <div class="game-card" data-game="word-guess">
+                <div class="game-icon">📝</div>
+                <h3>Kelime Tahmini</h3>
+                <p>Klasik adam asmaca oyunu</p>
+                <button class="play-btn">Oyna</button>
+            </div>
+
+            <!-- 5. Sayı Hafızası -->
+            <div class="game-card" data-game="number-memory">
+                <div class="game-icon">🧠</div>
+                <h3>Sayı Hafızası</h3>
+                <p>Sayı dizisini hatırla ve tekrarla</p>
+                <button class="play-btn">Oyna</button>
+            </div>
+
+            <!-- 6. Farkı Bul -->
+            <div class="game-card" data-game="find-difference">
+                <div class="game-icon">🔍</div>
+                <h3>Farkı Bul</h3>
+                <p>Farklı renkteki kareyi bul</p>
+                <button class="play-btn">Oyna</button>
+            </div>
+
+            <!-- 7. Sıralı Tıklama -->
+            <div class="game-card" data-game="sequential-click">
+                <div class="game-icon">🔢</div>
+                <h3>Sıralı Tıklama</h3>
+                <p>Sayıları 1'den 12'ye sırayla tıkla</p>
+                <button class="play-btn">Oyna</button>
+            </div>
+
+            <!-- 8. Taş-Kağıt-Makas -->
+            <div class="game-card" data-game="rock-paper-scissors">
+                <div class="game-icon">✂️</div>
+                <h3>Taş-Kağıt-Makas</h3>
+                <p>Bilgisayara karşı oyna</p>
+                <button class="play-btn">Oyna</button>
+            </div>
+
+            <!-- 9. Renk Hafızası -->
+            <div class="game-card" data-game="color-memory">
+                <div class="game-icon">🌈</div>
+                <h3>Renk Hafızası</h3>
+                <p>Renk sırasını hatırla ve tekrarla</p>
+                <button class="play-btn">Oyna</button>
+            </div>
+
+            <!-- 10. Hafıza Kartları -->
+            <div class="game-card" data-game="memory-cards">
+                <div class="game-icon">🃏</div>
+                <h3>Hafıza Kartları</h3>
+                <p>Eşleşen kartları bul</p>
+                <button class="play-btn">Oyna</button>
+            </div>
+
+            <!-- 11. Mayın Tarlası -->
+            <div class="game-card" data-game="minesweeper">
+                <div class="game-icon">💣</div>
+                <h3>Mayın Tarlası</h3>
+                <p>Klasik mayın tarlası oyunu</p>
+                <button class="play-btn">Oyna</button>
+            </div>
+
+            <!-- 12. Desen Hafızası -->
+            <div class="game-card" data-game="pattern-memory">
+                <div class="game-icon">🎯</div>
+                <h3>Desen Hafızası</h3>
+                <p>Deseni hatırla ve tekrarla</p>
+                <button class="play-btn">Oyna</button>
+            </div>
+
+            <!-- 13. Yazma Hızı Testi -->
+            <div class="game-card" data-game="typing-speed">
+                <div class="game-icon">⌨️</div>
+                <h3>Yazma Hızı Testi</h3>
+                <p>Kelimeleri hızlıca yaz</p>
+                <button class="play-btn">Oyna</button>
+            </div>
+
+            <!-- 14. Aritmetik Dehası -->
+            <div class="game-card" data-game="math-genius">
+                <div class="game-icon">🧮</div>
+                <h3>Aritmetik Dehası</h3>
+                <p>Matematik sorularını hızlıca çöz</p>
+                <button class="play-btn">Oyna</button>
+            </div>
+        </div>
+
+        <!-- Oyun Modal -->
+        <div id="gameModal" class="modal">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h2 id="modalTitle">Oyun Başlığı</h2>
+                    <span class="close">&times;</span>
+                </div>
+                <div class="modal-body" id="modalBody">
+                    <!-- Oyun içeriği buraya gelecek -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
